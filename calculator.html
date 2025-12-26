@@ -1,0 +1,55 @@
+<!--
+Сайт розроблено студенткою Бурдун Яною
+Факультет ФТМ, група 2-21
+-->
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Калькулятор кредиту</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Калькулятор бізнес-кредиту</h1>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="calculator.html">Калькулятор</a>
+        <a href="about.html">Про проєкт</a>
+        <a href="rates.html">Ставки</a>
+        <a href="contacts.html">Контакти</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Розрахунок кредиту</h2>
+
+    <label>Сума кредиту (грн):</label>
+    <input type="number" id="amount">
+
+    <label>Термін (місяців):</label>
+    <input type="number" id="months">
+
+    <label>Річна відсоткова ставка (%):</label>
+    <input type="number" id="rate">
+
+    <br><br>
+    <button onclick="calculate()">Розрахувати</button>
+
+    <h3>Результат:</h3>
+    <p id="monthly"></p>
+    <p id="overpayment"></p>
+</main>
+
+<footer>
+    <p>Розробила: Бурдун Яна, ФТМ, група 2-21</p>
+</footer>
+
+<!-- JS підключаємо з тієї ж папки -->
+<script src="calculator.js"></script>
+
+</body>
+</html>
+
